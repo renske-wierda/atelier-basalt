@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atelierbasalt.nl/sitemap.xml
